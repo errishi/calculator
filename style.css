@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    --operator-color: #ffb703;
+    --secondary-operator-color: #6c757d;
+    --accent-color: #343a40;
+    --primary-text-color: #ffff;
+}
+
+.main-container{
+    width: 300px;
+    height: 400px;
+    margin: auto;
+    border-radius: 15px;
+    margin-top: 6em;
+    padding: 10px;
+    background-color: black;
+    display: grid;
+    grid-template-rows: repeat(6, 1fr);
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 7px 8px;
+}
+
+button{
+    border: none;
+    transition: background 0.2s;
+}
+
+button:hover {
+  background: #cbd5e1;
+}
+
+.display{
+    grid-row: 1;
+    grid-column: 1/5;
+    width: 100%;
+    height: 100%;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    /* background-color: blueviolet; */
+}
+
+#result{
+    position: relative;
+    left: 15.8em;
+    top: 2.3em;
+}
+
+.calculator-display{
+    height: 100%;
+    width: 100%;
+    color: var(--primary-text-color);
+    font-size: 1.5em;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.keyNum{
+    width: 88%;
+    height: 100%;
+    background-color: var(--accent-color);
+    color: var(--primary-text-color);
+    border-radius: 100%;
+    font-size: 1.3em;
+    font-family: "Nunito", sans-serif;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 4px;
+    cursor: pointer;
+}
+
+#divide,#multiply,#subtract,#addition,#equal{
+    background-color: var(--operator-color);
+    color: var(--primary-text-color);
+    font-size: 1.6em;
+    font-weight: 600;
+}
+
+#AC,#positiveNegati,#percent{
+    background-color: var(--secondary-operator-color);
+    color: var(--primary-text-color);
+}
